@@ -1,0 +1,36 @@
+.blog-listing-block .cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.blog-listing-block .card {
+  border: 1px solid #e6e6e6;
+  padding: 12px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.blog-listing-block .card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.blog-listing-block .card h3 {
+  margin: .5rem 0;
+}
+
+.blog-listing-block .blog-filter {
+  margin: 8px 0;
+}
+
+@media (width >=768px){
+  .blog-listing-block .cards{grid-template-columns:repeat(2,1fr)}
+}
+
+@media (width >=1200px){
+  .blog-listing-block .cards{grid-template-columns:repeat(3,1fr)}
+}
+
