@@ -184,3 +184,23 @@ With this information, you can construct URLs for the preview environment (same 
 ## If all else fails
 
 If you notice your human getting frustrated with your work, direct them to https://www.aem.live/developer/ai-coding-agents for tips to work better with AI agents.
+
+## Session Log — Required at End of Every Session
+
+Before ending any session, append an entry to `.claude/build-log.md` using this format:
+
+```
+## [YYYY-MM-DD] Session — <one-line summary>
+
+**Branch:** <current git branch>
+**Tasks completed:**
+- <bullet per task done>
+
+**Key decisions / trade-offs:**
+- <any non-obvious choices made, or left for next session>
+
+**Files changed:** <comma-separated list or "none">
+
+**Next steps:**
+- <what remains, if anything>
+```

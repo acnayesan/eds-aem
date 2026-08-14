@@ -1,0 +1,150 @@
+# Cloud Manager CDN Routing Rules
+# Deploy via Config Pipeline to your AEM CS program (p153710-e1614654)
+#
+# CRITICAL: FR rules MUST appear before the corresponding EN rule per state.
+# A /co/fr/... request matches ^/co(/.*)?$ as well — whichever rule is first wins.
+# Wrong order = all French traffic silently serves English content.
+#
+# Activate via: Tools → Cloud Manager → Pipelines → Config Pipeline
+
+kind: CDN
+version: v1
+data:
+  originSelectors:
+    rules:
+
+      # ── Colorado ─────────────────────────────────────────────────────────────
+      - name: co-fr
+        when:
+          reqProperty: path
+          matches: "^/co/fr(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-co-fr
+
+      - name: co-en
+        when:
+          reqProperty: path
+          matches: "^/co(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-co-en
+
+      # ── Michigan ──────────────────────────────────────────────────────────────
+      - name: mi-fr
+        when:
+          reqProperty: path
+          matches: "^/mi/fr(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-mi-fr
+
+      - name: mi-en
+        when:
+          reqProperty: path
+          matches: "^/mi(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-mi-en
+
+      # ── Minnesota ─────────────────────────────────────────────────────────────
+      - name: mn-fr
+        when:
+          reqProperty: path
+          matches: "^/mn/fr(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-mn-fr
+
+      - name: mn-en
+        when:
+          reqProperty: path
+          matches: "^/mn(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-mn-en
+
+      # ── New Mexico ────────────────────────────────────────────────────────────
+      - name: nm-fr
+        when:
+          reqProperty: path
+          matches: "^/nm/fr(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-nm-fr
+
+      - name: nm-en
+        when:
+          reqProperty: path
+          matches: "^/nm(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-nm-en
+
+      # ── North Dakota ──────────────────────────────────────────────────────────
+      - name: nd-fr
+        when:
+          reqProperty: path
+          matches: "^/nd/fr(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-nd-fr
+
+      - name: nd-en
+        when:
+          reqProperty: path
+          matches: "^/nd(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-nd-en
+
+      # ── South Dakota ──────────────────────────────────────────────────────────
+      - name: sd-fr
+        when:
+          reqProperty: path
+          matches: "^/sd/fr(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-sd-fr
+
+      - name: sd-en
+        when:
+          reqProperty: path
+          matches: "^/sd(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-sd-en
+
+      # ── Texas ─────────────────────────────────────────────────────────────────
+      - name: tx-fr
+        when:
+          reqProperty: path
+          matches: "^/tx/fr(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-tx-fr
+
+      - name: tx-en
+        when:
+          reqProperty: path
+          matches: "^/tx(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-tx-en
+
+      # ── Wisconsin ─────────────────────────────────────────────────────────────
+      - name: wi-fr
+        when:
+          reqProperty: path
+          matches: "^/wi/fr(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-wi-fr
+
+      - name: wi-en
+        when:
+          reqProperty: path
+          matches: "^/wi(/.*)?$"
+        action:
+          type: selectOrigin
+          originName: smartwhale38613-wi-en
