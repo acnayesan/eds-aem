@@ -30,7 +30,9 @@ function detectLocale() {
 }
 
 function buildAlternateUrl(currentLocale) {
-  const { hostname, pathname, search, hash } = window.location;
+  const {
+    hostname, pathname, search, hash,
+  } = window.location;
 
   // Dev environment: swap -en / -fr in hostname, keep same path
   const edsSiteMatch = hostname.match(EDS_HOST_RE);

@@ -21,9 +21,13 @@
   "homepage": "https://github.com/adobe/aem-boilerplate#readme",
   "devDependencies": {
     "@babel/eslint-parser": "7.29.7",
+    "axe-core": "^4.13.0",
     "eslint": "8.57.1",
     "eslint-config-airbnb-base": "15.0.0",
     "eslint-plugin-import": "2.32.0",
+    "jsdom": "^29.1.1",
+    "pa11y": "^9.1.1",
+    "puppeteer": "^25.7.0",
     "stylelint": "17.14.1",
     "stylelint-config-standard": "40.0.0"
   }

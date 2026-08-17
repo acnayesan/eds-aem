@@ -12,3 +12,10 @@ helix-importer-ui
 !CLAUDE.md
 !AGENTS.md
 
+.agents
+.tmp_checks
+import-work
+en
+scripts/skill-orchestrator.js
+AGENT_ORCHESTRATOR.md
+.github/workflows/pr-check.yml
