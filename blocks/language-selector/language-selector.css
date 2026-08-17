@@ -27,6 +27,7 @@
   text-underline-offset: 3px;
 }
 
+/* Hover and focus states for non-current options (default light context) */
 .language-selector .language-selector-option[aria-current="false"]:hover,
 .language-selector .language-selector-option[aria-current="false"]:focus-visible {
   background-color: rgb(0 0 0 / 6%);
@@ -46,14 +47,7 @@
   user-select: none;
 }
 
-/* Dark background contexts (e.g. dark nav or footer) */
-.language-selector .language-selector-option[aria-current="false"]:hover,
-.language-selector .language-selector-option[aria-current="false"]:focus-visible {
-  background-color: rgb(255 255 255 / 10%);
+@media (width >=600px){
+  .language-selector .language-selector-option{font-size:1rem}
 }
 
-@media (min-width: 600px) {
-  .language-selector .language-selector-option {
-    font-size: 1rem;
-  }
-}
